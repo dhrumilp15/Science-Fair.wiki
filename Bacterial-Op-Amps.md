@@ -1,6 +1,7 @@
 Note: For a version with _pictures and equations_, please refer to this document: https://docs.google.com/document/d/e/2PACX-1vTFCbfaFIKg-SqFPEE-NPDCh0G2phikgF9n1sOS9FEe655_zv9rllDXCai8GYprFX52pHf5R3YrA8MO/pub
+
 ## Abstract
-A novel genetic circuit design was modelled to emulate resistor units to be used with biological op-amps. The resistor units were set up inside synells,  which exploits quorum sensing to interact with the existing biological op-amp architecture via the negative feedback loop.
+A novel genetic circuit design was modelled to emulate resistor units to be used with biological op-amps. The resistor units were set up inside synells,  which exploits quorum sensing to interact with the existing biological op-amp architecture via the positive feedback loop.
 
 ## Purpose
 The purpose of this innovation is to investigate the efficacy of a novel resistor unit in a biological op-amp through simulation.
