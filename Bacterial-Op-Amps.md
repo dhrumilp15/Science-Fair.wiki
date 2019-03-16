@@ -1,4 +1,4 @@
-I would be very happy if you could look at this document, which includes helpful pictures of concepts and the equations of the model:
+I would be very grateful if you could look at this document, which includes helpful pictures of concepts and the equations of the model:
 https://docs.google.com/document/d/e/2PACX-1vTFCbfaFIKg-SqFPEE-NPDCh0G2phikgF9n1sOS9FEe655_zv9rllDXCai8GYprFX52pHf5R3YrA8MO/pub
 
 ## Abstract
